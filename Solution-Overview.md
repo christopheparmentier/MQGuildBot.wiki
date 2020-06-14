@@ -14,7 +14,7 @@ If you want to help, let's start by reading this !
 ## Support multiple guild (and probably allow guild setup within a sort of tool
 ## Be able to be hosted as one or more Docker Container
 
-#Nice to Have
+# Nice to Have
 ## Native OCR tool that does not imply paying google vision traffic (works well, but ccost around 4€/Monther/Guild)
 ## Web App to display stats and allow request
 
