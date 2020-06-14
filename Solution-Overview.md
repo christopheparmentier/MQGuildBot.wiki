@@ -4,9 +4,9 @@ If you want to help, let's start by reading this !
 
 # Project Goal:
 ## Import and process screenshot of Image Run sent by players
-## 2. Retrieve Player and Bot Information out of the Image
-## 3. Store relevant Data in a DB
-## 4. Generate and Display customizable statistics
+## Retrieve Player and Bot Information out of the Image
+## Store relevant Data in a DB
+## Generate and Display customizable statistics
 
 #Generic Requirements for all the solution
 ## Be language agnostic (e.g. allow import of all player languages within the game.
