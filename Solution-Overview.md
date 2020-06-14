@@ -8,7 +8,7 @@ If you want to help, let's start by reading this !
 ## Store relevant Data in a DB
 ## Generate and Display customizable statistics
 
-#Generic Requirements for all the solution
+# Generic Requirements for all the solution
 ## Be language agnostic (e.g. allow import of all player languages within the game.
 ## Import image when they are displayed within the guild discord channel.
 ## Support multiple guild (and probably allow guild setup within a sort of tool
